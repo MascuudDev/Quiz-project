@@ -14,13 +14,6 @@ An interactive Quiz Application built with **HTML, CSS, and JavaScript**.
 - CSS3
 - JavaScript
 
-## 💻 Installation
-1. Clone the repository:
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-2. Open the project folder.
-3. Run `index.html` in your browser.
 
 ## 👨‍💻 Developer
 **Mascuud** – Full Stack Developer
